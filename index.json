@@ -403,4 +403,11 @@
         "version": "1.0.1",
         "description": "由 Keiyoushi 的 Mihon 扩展转换为 Venera 漫画源"
     }
+    {
+  "name": "禁漫天堂",
+  "fileName": "jm.js",
+   "key": "jm",
+   "version": "1.4.0",
+   "description": "禁漫天堂漫畫源, 不能使用時請嘗試切換分流"
+}
 ]
